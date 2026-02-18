@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Tholdery</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #6b73c1 0%, #8b6db5 100%);
+            font-family: Arial, sans-serif;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px 35px;
+            width: 340px;
+            text-align: center;
+        }
+
+        .logo {
+            color: white;
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .title {
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 25px;
+        }
+
+        input {
+            width: 100%;
+            padding: 14px 16px;
+            margin-bottom: 14px;
+            border: none;
+            border-radius: 12px;
+            background: rgba(255,255,255,0.25);
+            color: white;
+            font-size: 14px;
+            outline: none;
+        }
+
+        input::placeholder { color: rgba(255,255,255,0.7); }
+
+        .btn {
+            width: 100%;
+            padding: 14px;
+            background: white;
+            color: #6b73c1;
+            border: none;
+            border-radius: 12px;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 5px;
+        }
+
+        .btn:hover { background: #f0f0f0; }
+
+        .login-link {
+            color: rgba(255,255,255,0.85);
+            font-size: 13px;
+            margin-top: 18px;
+        }
+
+        .login-link a {
+            color: white;
+            font-weight: bold;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="logo">Tholdery</div>
+        <div class="title">Регистрация</div>
+        <input type="text" placeholder="Никнейм">
+        <input type="email" placeholder="Email">
+        <input type="password" placeholder="Пароль">
+        <button class="btn">Создать аккаунт</button>
+        <div class="login-link">Уже есть аккаунт? <a href="#">Войти</a></div>
+    </div>
+</body>
+</html>
